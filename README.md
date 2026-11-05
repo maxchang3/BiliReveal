@@ -27,6 +27,7 @@
 
 - [从 Greasy Fork 安装](https://greasyfork.org/scripts/466815)
 - [从 Github Release 安装](https://github.com/MaxChang3/Bilibili-Web-Show-IP-Location/releases/latest/download/bilireveal.user.js)
+- [从 ScriptCat 安装](https://scriptcat.org/zh-CN/script-show-page/8763)
 
 <details>
 <summary>Lite 版本（FireMonkey 等对沙箱隔离要求严格的脚本管理器 / 需要 Page Context 注入的场景）</summary>
