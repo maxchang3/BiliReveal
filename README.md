@@ -53,7 +53,7 @@
 - **为什么个人主页的 IP 属地没有显示？**
   - 个人主页需要额外的逻辑处理，已单独实现：
     - [Greasy Fork](https://greasyfork.org/scripts/534807)
-    - [Github](https://github.com/maxchang3/userscripts/blob/main/BiliRevealForSpace/README.md)
+    - [Github](https://github.com/maxchang3/BiliRevealForSpace)
 
 - **为什么我的评论区没有显示 IP 属地？**
   - 注意：在「[B 站上线 IP 属地功能](https://www.bilibili.com/read/cv17590180)」前发布的评论不会显示。
